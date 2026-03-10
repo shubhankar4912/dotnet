@@ -1,0 +1,53 @@
+# ----------------------------------------------------------------------
+# .NET Core / C# 
+# ----------------------------------------------------------------------
+# These are your "node_modules". Git will ignore all compiled binaries.
+[Bb]in/
+[Oo]bj/
+
+# Ignore NuGet package folders (if they end up in the project)
+packages/
+*.nupkg
+
+# ----------------------------------------------------------------------
+# IDE & Editor folders
+# ----------------------------------------------------------------------
+# Visual Studio Code local workspace settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio (Full) local workspace settings
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# ----------------------------------------------------------------------
+# Mac / Windows OS files
+# ----------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+
+# ----------------------------------------------------------------------
+# Logs & Databases
+# ----------------------------------------------------------------------
+# Ignore log files
+*.log
+
+# Ignore local SQLite databases (if you ever use them instead of SQL Server)
+*.sqlite
+*.db
+*.db-journal
+
+# ----------------------------------------------------------------------
+# Secrets & Environment Variables
+# ----------------------------------------------------------------------
+# Never push local environment variables or secret files to GitHub
+.env
+.env.*
